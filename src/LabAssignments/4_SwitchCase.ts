@@ -53,7 +53,7 @@ function calculator(a: number, b: number, operator: string) {
       console.log("Addition:", a + b);
       break;
     case "-":
-      console.log("Subtraction:", a - b);
+      console.log("Substraction:", a - b);
       break;
     case "*":
       console.log("Multiplication:", a * b);

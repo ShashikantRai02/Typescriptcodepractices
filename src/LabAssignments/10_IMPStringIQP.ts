@@ -1,5 +1,5 @@
 //  Longest Substring Without Repeating Characters
-function longestSubstring(str: string): number {
+function longestSubstring1(str: string): number {
   let maxLength = 0;
   for (let i = 0; i < str.length; i++) {
     let uniqueChars = new Set<string>();
@@ -14,10 +14,10 @@ function longestSubstring(str: string): number {
   return maxLength;
 }
 // Input
-let str = "abcabcbb";
+let str01 = "abcabcbb";
 // calling function
-let result: string = longestSubstring(str);
-console.log("Longest substring length:", result);
+let SSTresult: string = longestSubstring1(str01);
+console.log("Longest substring length:", SSTresult);
 
 /* 
 
